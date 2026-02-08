@@ -62,7 +62,8 @@ public class Assignment1{
 
 		}
 		else{
-			System.out.printf("Sorry we are unable to find");
+			System.out.print("Sorry we are unable to find");
 		}
 	}
+
 }
